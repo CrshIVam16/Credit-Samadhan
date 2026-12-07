@@ -2,7 +2,9 @@
 
 A clean, responsive Loan EMI Calculator built with vanilla **HTML, CSS, and JavaScript** for the **Credit Samadhaan** Software Development Intern (Stage 2) assessment.
 
-🔗 **Live Demo:** [Add your GitHub Pages link here]
+![alt text](image.png)
+
+🔗  [**Live Demo**](https://crshivam16.github.io/Credit-Samadhan/)
 
 ## Features
 - **Instant EMI Calculation:** Computes Monthly EMI, Principal Amount, Total Interest, and Total Payable in real time.
